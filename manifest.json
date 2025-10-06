@@ -1,0 +1,33 @@
+{
+  "manifest_version": 3,
+  "name": "Dark Navy Theme",
+  "version": "1.0",
+  "description": "A dark navy blue theme.",
+  "theme": {
+    "colors": {
+      "frame": [1, 1, 12],
+      "frame_inactive": [2, 2, 22],
+      "toolbar": [2, 2, 22],
+      "toolbar_text": [130, 231, 196],
+      "toolbar_button_icon": [255, 255, 255],
+      "bookmark_text": [130, 231, 196],
+      "tab_background_text": [204, 204, 204],
+      "tab_background_separator": [15, 15, 30],
+      "tab_selected": [100, 100, 160],
+      "tab_text": [130, 231, 196],
+      "tab_line": [74, 135, 255],
+      "toolbar_field": [15, 15, 50],
+      "toolbar_field_text": [130, 231, 196],
+      "toolbar_field_border": [25, 25, 60],
+      "toolbar_field_focus": [20, 20, 55],
+      "toolbar_field_border_focus": [74, 135, 255],
+      "button_background_hover": [30, 30, 70],
+      "ntp_background": [1, 1, 12],
+      "ntp_text": [130, 231, 196]
+    },
+    "properties": {
+      "ntp_background_alignment": "center",
+      "ntp_background_repeat": "no-repeat"
+    }
+  }
+}
