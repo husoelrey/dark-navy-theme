@@ -1,33 +1,33 @@
 {
   "manifest_version": 3,
-  "name": "Dark Navy Theme",
-  "version": "1.0",
-  "description": "A dark navy blue theme.",
+  "name": "Dark Navy v3.3C - Moonlight",
+  "version": "3.3",
+  "description": "A mint moon and gold stars on the deep navy toolbar for vertical tabs, with a matching horizontal tab strip.",
   "theme": {
     "colors": {
-      "frame": [1, 1, 12],
-      "frame_inactive": [2, 2, 22],
-      "toolbar": [2, 2, 22],
-      "toolbar_text": [130, 231, 196],
-      "toolbar_button_icon": [255, 255, 255],
-      "bookmark_text": [130, 231, 196],
-      "tab_background_text": [204, 204, 204],
-      "tab_background_separator": [15, 15, 30],
-      "tab_selected": [100, 100, 160],
-      "tab_text": [130, 231, 196],
-      "tab_line": [74, 135, 255],
-      "toolbar_field": [15, 15, 50],
-      "toolbar_field_text": [130, 231, 196],
-      "toolbar_field_border": [25, 25, 60],
-      "toolbar_field_focus": [20, 20, 55],
-      "toolbar_field_border_focus": [74, 135, 255],
-      "button_background_hover": [30, 30, 70],
+      "frame": [2, 3, 18],
+      "frame_inactive": [2, 3, 18],
+      "background_tab": [2, 3, 18],
+      "background_tab_inactive": [2, 3, 18],
+      "tab_background_text": [183, 216, 224],
+      "tab_background_text_inactive": [183, 216, 224],
+      "tab_text": [147, 246, 214],
+      "toolbar": [5, 7, 24],
+      "toolbar_text": [147, 246, 214],
+      "toolbar_button_icon": [185, 200, 224],
+      "bookmark_text": [147, 246, 214],
+      "omnibox_background": [2, 3, 17],
+      "omnibox_text": [147, 246, 214],
       "ntp_background": [1, 1, 12],
-      "ntp_text": [130, 231, 196]
+      "ntp_text": [147, 246, 214],
+      "ntp_link": [170, 234, 239]
     },
-    "properties": {
-      "ntp_background_alignment": "center",
-      "ntp_background_repeat": "no-repeat"
+    "images": {
+      "theme_frame": "strip.png",
+      "theme_frame_inactive": "strip.png",
+      "theme_tab_background": "strip.png",
+      "theme_tab_background_inactive": "strip.png",
+      "theme_toolbar": "toolbar.png"
     }
   }
 }
